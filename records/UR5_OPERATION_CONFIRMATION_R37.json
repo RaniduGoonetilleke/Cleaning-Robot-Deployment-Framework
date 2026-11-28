@@ -1,0 +1,58 @@
+{
+  "record": "Our UR5 operating sequence: revised summary of our study records",
+  "date": "2026-09-29",
+  "status": "Revised interpretation accompanying the revised manuscript. The earlier summary is preserved in historical/UR5_OPERATION_CONFIRMATION_20260929.json; this is not a new experiment or byte-level verification of the demonstration.",
+  "source": "Factual summary of answers from our co-author who developed the UR5 programs, retained privately by the authors. Informal messages are not reproduced.",
+  "confirmed_points": [
+    {
+      "id": "C1",
+      "statement": "Our wiping program follows predefined joint waypoints after a dirty-region trigger, returns to the camera position and continues monitoring. Its wiping path does not use the detected coordinates."
+    },
+    {
+      "id": "C2",
+      "statement": "After starting the program, the person observes. No further movement commands or target approvals were required in the described demonstration."
+    },
+    {
+      "id": "C3",
+      "statement": "The intended cleaning target is stationary. Trials involving board movement worked only partly. The account does not establish when the movement occurred or whether the board was tracked reliably during contact."
+    },
+    {
+      "id": "C4",
+      "statement": "When detection and depth processing succeed, the tracker sends a trigger if either the red or green pixel count exceeds 250. A clean display requires both counts to be at most 250. The clean display does not stop the monitoring loop or cancel an earlier trigger. No new trigger can also mean a missed detection or unusable depth, not a clean result."
+    },
+    {
+      "id": "C5",
+      "statement": "We did not implement active contact-force regulation in our UR5 prototype, and we report no measured contact-force value."
+    },
+    {
+      "id": "C6",
+      "statement": "The final report describes the implementation demonstrated in the video. This rests on our co-author's confirmation, without any comparison of executed source-code bytes."
+    }
+  ],
+  "interpretation": [
+    "dirty-region triggers start predefined wiping cycles; monitoring continues without a trigger",
+    "after starting, the person only watched and gave no further command or target approval (the attendant role)",
+    "the intended task uses a static target, board-movement tests worked only partly, and when the movement happened is not specified",
+    "we did not implement active contact-force regulation in our prototype, and we report no measured contact-force value; this does not establish that no separate measurement ever existed",
+    "according to our co-author's confirmation, the final report and the video describe the same implementation (no byte-level code comparison was made)"
+  ],
+  "not_established": [
+    "a measured cleaning effectiveness",
+    "a success rate over repeated runs",
+    "reliable tracking of a moving target",
+    "a glass-surface trial"
+  ],
+  "correction": {
+    "date": "2026-11-27",
+    "earlier_summary_sha256": "9ced2b592dcf583bc967c46800120d6b7b52f2b8844799d4936a6a2db9812e2b",
+    "earlier_summary": "historical/UR5_OPERATION_CONFIRMATION_20260929.json",
+    "basis": "Revised manuscript Section 4.2 and Table 7, checked against the supplied wiping and camera scripts during the manuscript review.",
+    "changes": [
+      "Separate a dirty trigger from a command to stop the monitoring loop.",
+      "Include both red and green pixel counts.",
+      "Replace an unsupported claim that no force measurement ever occurred with the agreed reporting statement.",
+      "Name the source of the answers as our co-author who developed the UR5 programs (28 November 2026); the points themselves are unchanged."
+    ],
+    "scope": "Narrative correction only. Frozen catalogue inputs and recorded planning decisions are unchanged. See docs/UR5_RECORD_UPDATES.md for their historical interpretation."
+  }
+}

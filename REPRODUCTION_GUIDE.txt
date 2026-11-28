@@ -1,0 +1,148 @@
+Reproducing the planning results and recorded analyses
+
+This guide accompanies the revised manuscript, Industry 5.0-Based Framework
+for Robot Deployment Planning in Cleaning Services: An Offline Proof of Concept.
+Figure and table numbers below follow the revised manuscript of 26 November 2026.
+
+Start here
+
+Use a working copy, because the commands write logs and regenerated results.
+Run from the repository root with Python 3.12 and NumPy 2.3.5:
+
+    python3 -B reproduce_all.py --check
+    python3 -B reproduce_all.py
+
+Install NumPy in your own environment if needed. The launcher checks the
+manifest, runs twelve commands and compares the recreated plans with the
+stored expected identities. Its PASS line reports that all twelve commands
+passed.
+Individual logs are verification/command_01.log through command_12.log;
+verification/ALL_COMMANDS.json lists their exit codes.
+
+These checks reproduce software outputs and calculations from recorded data.
+They do not run a robot, a detector model or Isaac Sim.
+
+Results and commands
+
+1. Recommendation rule and stored admission decisions (Tables 3 and 4;
+   Section 5.1; Table 13 and Supplementary Methods S8)
+       python3 -B scripts/reproduce.py
+   Checks 67 selector tests, 29 examples, 288 rule-table cases and 20 stored
+   admission snapshots. Outputs include verification/TABLE2_SEMANTICS.json
+   and verification/TRACE_REPRODUCTION.json. The historical filename
+   records/TABLE2.md corresponds to revised Table 3. The trace check is a
+   retrospective consistency check and makes no new prospective prediction.
+
+2. G1 force summaries (Tables 9 and 10; Supplementary Methods S2)
+       python3 -B scripts/reproduce_metrics.py
+       python3 -B catalogue_r3/reproduce_8N_metrics.py
+   Inputs are the reduced arrays in data/ and catalogue_r3/data/.
+   Outputs are verification/METRIC_REPRODUCTION.json and
+   verification/METRIC_REPRODUCTION_8N.json. Compare the defined metric and
+   time window before comparing numbers. These commands recalculate the
+   supplied force and joint-position quantities but not every diagnostic in the
+   paper. Raw image, full contact-matrix and journal checks need other records.
+
+3. Job plans (Table 11 and Figure 6)
+       python3 -B job_example/run_example.py
+   Writes job_example/results/JOB_PLAN_TABLE.md and three PLAN_*.json files.
+   The twelve-task customer example has seven evidence blocks, three missing-
+   input blocks and two permitted manual alternatives. It makes nine selector
+   calls. The manual alternatives leave the original regulated requests unmet.
+   This command regenerates the plan data. Figure 6 is supplied as finished
+   artwork.
+
+4. Planner checks (Section 5.1; Supplementary Methods S6)
+       python3 -B -m unittest -v job_example/test_job_plan.py
+       python3 -B job_example/negative_controls.py
+   Expected: 57 tests pass and all 56 deliberate faults are caught. Both commands
+   check software rules and do not measure planning time or cleaning quality.
+
+5. Evidence growth (Table 12; Supplementary Methods S3)
+       python3 -B catalogue_r3/example_evidence_growth.py
+   Prints the decisions before and after the 8 N records are included. The
+   launcher saves and checks catalogue_r3/EVIDENCE_GROWTH.json. Exactly 7.5 N
+   remains withheld: it is untested, not shown to fail.
+
+6. Location-B lifecycle (Table 15)
+       python3 -B lifecycle_example/lifecycle_b.py
+       python3 -B -m unittest -v lifecycle_example/test_lifecycle_b.py
+   The first prints the retrospective reconstruction; the second runs five
+   tests. The launcher saves both outputs in command_06.log and command_07.log.
+
+7. Catalogue and declaration checks
+       python3 -B -m unittest -v catalogue_r3/test_catalogue_r3.py
+       python3 -B -m unittest -v catalogue_r4/test_catalogue_r4.py
+       python3 -B job_example/author_declarations.py
+   Expected: eleven and eight catalogue tests pass. The declaration example
+   binds a choice or confirmation to its plan. Omitted native source files
+   are listed in catalogue_r3/PUBLIC_OMISSIONS.json.
+
+Additional checks outside the twelve-command launcher
+
+    mkdir -p verification
+    python3 -B repro/fuzz_invariants.py verification/FUZZ_INVARIANTS.json
+    python3 -B selector/validate_and_attack_original.py
+    python3 -B scripts/retrospective_sensitivity.py
+
+Expected: 60,000 seeded generated cases with no guard violations; all 82
+deliberate selector faults caught; and the retrospective analysis matches
+analysis/RETROSPECTIVE_SENSITIVITY.json. Mutation logs are written under
+verification/selector_mutations/. The retrospective grids and record-removal
+policies were authored after outcomes were known, with invented current facts.
+They are not a prospective hold-out or independent-planner benchmark.
+See Supplementary Methods S9 for interpretation.
+
+Recorded-metric example (Supplementary Methods S5)
+
+    python3 -B scripts/recorded_metric_example.py --output verification/RECORDED_METRIC_EXAMPLE.json
+
+Choose a new output filename on a repeat; the script refuses to overwrite one.
+At D, right-pad maximum absolute force errors are 0.3448512059 N at 7 N and
+0.3939047971 N at 8 N. Each covers 800 samples in 2 < phase_t_s <= 6 seconds.
+With invented passing checks, a 7-8 N setpoint interval and a 0.35 N bound
+on this recorded metric, only the 7 N record remains for confirmation. Six
+requests are checked. The bound was chosen retrospectively; it is not a
+future-error guarantee or a validated continuous force range.
+
+UR5 detection requests (Section 4.2; replies to Reviewer 2)
+
+    python3 -B scripts/ur5_detection_request_example.py
+
+Expected: SELECT for documented-scene detection with no numerical score
+requirement; WITHHOLD for each of four requests requiring a score, published
+evidence, a different scene or regulated wiping. Current checks are invented
+passing values. The script illustrates the frozen catalogue, which carries
+no admitted detector score. Read docs/UR5_RECORD_UPDATES.md with its historical
+qualifiers. Our revised training account does not automatically qualify a
+deployment score or a new setting.
+
+Browser exports (Section 3.4; Supplementary Methods S1)
+
+The website is a separate release. Its public source repository is:
+https://github.com/RaniduGoonetilleke/Fieldwork-Cleaning-Planner
+Use the app release matching the export. In a working copy of that repository:
+    node replay_booking.mjs path/to/booking.json
+    python3 -B replay_plan.py path/to/plan.json
+The first applies to the manager view's exact booking export; the second to
+the research view's exact plan export. Follow that release's README for its
+dependencies and supported versions. PDF reports are readable snapshots and
+cannot be replayed. Neither replay verifies entered conditions or completed
+work. The app's replay tools and their dependencies are not bundled here.
+
+Figures and experimental scope
+
+The six PNGs in figures/ are exact copies of the revised manuscript images.
+Figures 1 and 2 also have editable SVG and PowerPoint files. Figure 5 uses the
+revised Table 10 label; Figure 6 distinguishes the snapshot before owner
+choice and confirmation. figures/FIGURE_SOURCES.json records identities and
+credits. This release supplies the finished figures without a complete figure
+build.
+
+Our published UR3 hardware study is described in Goonetilleke and Khalid
+(2026), doi:10.3389/frobt.2026.1897261, with its associated repository.
+Our UR5 controller source, trained models, datasets and trial archive remain
+outside this release. Table 8 and Supplementary Methods S11 describe the saved
+training evidence and its unresolved links to particular demonstrations.
+The G1 reduced arrays do not include the full simulator source, raw journals,
+image archive or contact matrices needed to repeat the original acquisition.

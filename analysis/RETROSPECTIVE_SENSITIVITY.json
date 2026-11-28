@@ -1,0 +1,270 @@
+{
+ "scope": "Authored retrospective illustration on existing records. Live facts are synthetic. No robot or simulator ran. An offer here means an option awaits confirmation or an owner choice, not that a robot was dispatched.",
+ "request_grids": {
+  "note": "The two grids ask different questions and have different denominators, so they are not paired outcomes for the same demands. Neither is a sample of customer demand. Every 1 N window contains 7 N or 8 N by construction. Withheld requests were mostly never run, so they are not proven unnecessary refusals.",
+  "exact_setpoint_requests": {
+   "requests": 42,
+   "offered_awaiting_confirmation_or_choice": 8,
+   "withheld": 34,
+   "decisions": {
+    "CONFIRM": 8,
+    "WITHHOLD": 34
+   }
+  },
+  "exact_setpoint_requests_at_A_to_D": {
+   "requests": 28,
+   "offered_awaiting_confirmation_or_choice": 8,
+   "withheld": 20,
+   "decisions": {
+    "CONFIRM": 8,
+    "WITHHOLD": 20
+   }
+  },
+  "one_newton_window_requests": {
+   "requests": 30,
+   "offered_awaiting_confirmation_or_choice": 20,
+   "withheld": 10,
+   "decisions": {
+    "ASK": 4,
+    "CONFIRM": 16,
+    "WITHHOLD": 10
+   }
+  },
+  "one_newton_window_requests_at_A_to_D": {
+   "requests": 20,
+   "offered_awaiting_confirmation_or_choice": 20,
+   "withheld": 0,
+   "decisions": {
+    "ASK": 4,
+    "CONFIRM": 16
+   }
+  },
+  "exact_decisions": {
+   "A@6": "WITHHOLD",
+   "A@6.5": "WITHHOLD",
+   "A@7": "CONFIRM",
+   "A@7.5": "WITHHOLD",
+   "A@8": "CONFIRM",
+   "A@8.5": "WITHHOLD",
+   "A@9": "WITHHOLD",
+   "B@6": "WITHHOLD",
+   "B@6.5": "WITHHOLD",
+   "B@7": "CONFIRM",
+   "B@7.5": "WITHHOLD",
+   "B@8": "CONFIRM",
+   "B@8.5": "WITHHOLD",
+   "B@9": "WITHHOLD",
+   "C@6": "WITHHOLD",
+   "C@6.5": "WITHHOLD",
+   "C@7": "CONFIRM",
+   "C@7.5": "WITHHOLD",
+   "C@8": "CONFIRM",
+   "C@8.5": "WITHHOLD",
+   "C@9": "WITHHOLD",
+   "D@6": "WITHHOLD",
+   "D@6.5": "WITHHOLD",
+   "D@7": "CONFIRM",
+   "D@7.5": "WITHHOLD",
+   "D@8": "CONFIRM",
+   "D@8.5": "WITHHOLD",
+   "D@9": "WITHHOLD",
+   "E@6": "WITHHOLD",
+   "E@6.5": "WITHHOLD",
+   "E@7": "WITHHOLD",
+   "E@7.5": "WITHHOLD",
+   "E@8": "WITHHOLD",
+   "E@8.5": "WITHHOLD",
+   "E@9": "WITHHOLD",
+   "F@6": "WITHHOLD",
+   "F@6.5": "WITHHOLD",
+   "F@7": "WITHHOLD",
+   "F@7.5": "WITHHOLD",
+   "F@8": "WITHHOLD",
+   "F@8.5": "WITHHOLD",
+   "F@9": "WITHHOLD"
+  },
+  "window_decisions": {
+   "A@6-7": "CONFIRM",
+   "A@6.5-7.5": "CONFIRM",
+   "A@7-8": "ASK",
+   "A@7.5-8.5": "CONFIRM",
+   "A@8-9": "CONFIRM",
+   "B@6-7": "CONFIRM",
+   "B@6.5-7.5": "CONFIRM",
+   "B@7-8": "ASK",
+   "B@7.5-8.5": "CONFIRM",
+   "B@8-9": "CONFIRM",
+   "C@6-7": "CONFIRM",
+   "C@6.5-7.5": "CONFIRM",
+   "C@7-8": "ASK",
+   "C@7.5-8.5": "CONFIRM",
+   "C@8-9": "CONFIRM",
+   "D@6-7": "CONFIRM",
+   "D@6.5-7.5": "CONFIRM",
+   "D@7-8": "ASK",
+   "D@7.5-8.5": "CONFIRM",
+   "D@8-9": "CONFIRM",
+   "E@6-7": "WITHHOLD",
+   "E@6.5-7.5": "WITHHOLD",
+   "E@7-8": "WITHHOLD",
+   "E@7.5-8.5": "WITHHOLD",
+   "E@8-9": "WITHHOLD",
+   "F@6-7": "WITHHOLD",
+   "F@6.5-7.5": "WITHHOLD",
+   "F@7-8": "WITHHOLD",
+   "F@7.5-8.5": "WITHHOLD",
+   "F@8-9": "WITHHOLD"
+  }
+ },
+ "record_removal": {
+  "what_this_is": "One profile removed at a time, keeping the same location's other force profile. All cases and policies were chosen after the outcomes were known, so this is a record-masking illustration.",
+  "rows": [
+   {
+    "location": "A",
+    "setpoint_n": 7.0,
+    "recorded_status": "completed",
+    "exact_rule_decision": "WITHHOLD",
+    "range_radius_ablation_offers": true,
+    "range_radius_ablation_with_recorded_guards_offers": true,
+    "same_location_1N_heuristic_offers": true
+   },
+   {
+    "location": "A",
+    "setpoint_n": 8.0,
+    "recorded_status": "completed",
+    "exact_rule_decision": "WITHHOLD",
+    "range_radius_ablation_offers": true,
+    "range_radius_ablation_with_recorded_guards_offers": true,
+    "same_location_1N_heuristic_offers": true
+   },
+   {
+    "location": "B",
+    "setpoint_n": 7.0,
+    "recorded_status": "completed",
+    "exact_rule_decision": "WITHHOLD",
+    "range_radius_ablation_offers": true,
+    "range_radius_ablation_with_recorded_guards_offers": true,
+    "same_location_1N_heuristic_offers": true
+   },
+   {
+    "location": "B",
+    "setpoint_n": 8.0,
+    "recorded_status": "completed",
+    "exact_rule_decision": "WITHHOLD",
+    "range_radius_ablation_offers": true,
+    "range_radius_ablation_with_recorded_guards_offers": true,
+    "same_location_1N_heuristic_offers": true
+   },
+   {
+    "location": "C",
+    "setpoint_n": 7.0,
+    "recorded_status": "completed",
+    "exact_rule_decision": "WITHHOLD",
+    "range_radius_ablation_offers": true,
+    "range_radius_ablation_with_recorded_guards_offers": true,
+    "same_location_1N_heuristic_offers": true
+   },
+   {
+    "location": "C",
+    "setpoint_n": 8.0,
+    "recorded_status": "completed",
+    "exact_rule_decision": "WITHHOLD",
+    "range_radius_ablation_offers": true,
+    "range_radius_ablation_with_recorded_guards_offers": true,
+    "same_location_1N_heuristic_offers": true
+   },
+   {
+    "location": "D",
+    "setpoint_n": 7.0,
+    "recorded_status": "completed",
+    "exact_rule_decision": "WITHHOLD",
+    "range_radius_ablation_offers": true,
+    "range_radius_ablation_with_recorded_guards_offers": true,
+    "same_location_1N_heuristic_offers": true
+   },
+   {
+    "location": "D",
+    "setpoint_n": 8.0,
+    "recorded_status": "completed",
+    "exact_rule_decision": "WITHHOLD",
+    "range_radius_ablation_offers": true,
+    "range_radius_ablation_with_recorded_guards_offers": true,
+    "same_location_1N_heuristic_offers": true
+   },
+   {
+    "location": "E",
+    "setpoint_n": 7.0,
+    "recorded_status": "refused at selection, target hidden, wiping not started",
+    "exact_rule_decision": "WITHHOLD",
+    "range_radius_ablation_offers": true,
+    "range_radius_ablation_with_recorded_guards_offers": false,
+    "same_location_1N_heuristic_offers": false
+   },
+   {
+    "location": "F",
+    "setpoint_n": 7.0,
+    "recorded_status": "refused by the offline path check (joint margin), never run",
+    "exact_rule_decision": "WITHHOLD",
+    "range_radius_ablation_offers": true,
+    "range_radius_ablation_with_recorded_guards_offers": false,
+    "same_location_1N_heuristic_offers": false
+   }
+  ],
+  "counts": {
+   "exact_rule": {
+    "offers_at_recorded_completions": 0,
+    "withheld_recorded_successes_after_profile_removal": 8,
+    "offers_at_previously_blocked_locations": 0,
+    "no_offer_at_previously_blocked_locations": 2
+   },
+   "range_radius_ablation": {
+    "offers_at_recorded_completions": 8,
+    "withheld_recorded_successes_after_profile_removal": 0,
+    "offers_at_previously_blocked_locations": 2,
+    "no_offer_at_previously_blocked_locations": 0
+   },
+   "range_radius_ablation_with_recorded_guards": {
+    "offers_at_recorded_completions": 8,
+    "withheld_recorded_successes_after_profile_removal": 0,
+    "offers_at_previously_blocked_locations": 0,
+    "no_offer_at_previously_blocked_locations": 2
+   },
+   "same_location_1N_heuristic": {
+    "offers_at_recorded_completions": 8,
+    "withheld_recorded_successes_after_profile_removal": 0,
+    "offers_at_previously_blocked_locations": 0,
+    "no_offer_at_previously_blocked_locations": 2
+   }
+  },
+  "limits": [
+   "The four recoveries at 7 N are selected: 8 N ran only where the 7 N control had passed, so each of these 7 N successes was a prerequisite for the 8 N record used to recover it (4 cases).",
+   "The four recoveries at 8 N are known successes at the same four selected locations.",
+   "E and F are not measured wiping failures. E was refused at selection and F was refused offline and never run.",
+   "The heuristics do not transfer evidence: they show which recorded cases a looser policy would have offered."
+  ]
+ },
+ "customer_job_force_bounds": {
+  "tasks": 12,
+  "tasks_with_a_robot": 0,
+  "task_states_and_assignments_unchanged_at_0p1_to_100N": true,
+  "task_states_and_assignments_unchanged_at_7p25_to_7p75N": true,
+  "selector_outcomes_unchanged_in_both": true,
+  "limit": "One authored scenario, already blocked by other evidence and input gaps. This does not show that force settings are unimportant in other jobs."
+ },
+ "geometry": {
+  "B_cm": [
+   8.0,
+   0.0
+  ],
+  "C_cm": [
+   -8.0,
+   0.0
+  ],
+  "E_cm": [
+   0.0,
+   0.0
+  ],
+  "E_is_the_midpoint_of_B_and_C": true,
+  "limit": "A counterexample to treating the segment between successful locations as supported without a visibility check. Interpolation would give a prediction, not a new evidence record."
+ }
+}

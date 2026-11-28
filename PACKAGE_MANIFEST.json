@@ -1,0 +1,227 @@
+{
+  "package": "research_release_20261128_new_repository",
+  "status": "CORRECTED_RELEASE",
+  "commands": [
+    [
+      "scripts/reproduce.py"
+    ],
+    [
+      "-m",
+      "unittest",
+      "-v",
+      "catalogue_r3/test_catalogue_r3.py"
+    ],
+    [
+      "catalogue_r3/example_evidence_growth.py"
+    ],
+    [
+      "catalogue_r3/reproduce_8N_metrics.py"
+    ],
+    [
+      "-m",
+      "unittest",
+      "-v",
+      "catalogue_r4/test_catalogue_r4.py"
+    ],
+    [
+      "lifecycle_example/lifecycle_b.py"
+    ],
+    [
+      "-m",
+      "unittest",
+      "-v",
+      "lifecycle_example/test_lifecycle_b.py"
+    ],
+    [
+      "job_example/run_example.py"
+    ],
+    [
+      "-m",
+      "unittest",
+      "-v",
+      "job_example/test_job_plan.py"
+    ],
+    [
+      "job_example/author_declarations.py"
+    ],
+    [
+      "job_example/negative_controls.py"
+    ],
+    [
+      "scripts/reproduce_metrics.py"
+    ]
+  ],
+  "expected_generated_files": {
+    "catalogue_r3/EVIDENCE_GROWTH.json": "562c16a43aebc5818ee43c1b1f7e96ec200dd0a1bed8b0800bd8b7c1369a1a3d",
+    "job_example/results/JOB_PLAN_TABLE.md": "41f98d40743d002d1c665887c364969fc59f1cffc6da34396e5686f6594d5c87",
+    "job_example/results/PLAN_customer_building.json": "e18097e5e8283cd2af5685c777c824f1f9a7b5f64e08eac0f941ea8678f91c81",
+    "job_example/results/PLAN_tested_contexts.json": "6b8c7e7b3652d073753878b8a030abfa6a66b2a69e6ceb9567145568ff9fe455",
+    "job_example/results/PLAN_tested_contexts_with_synthetic_declarations.json": "534421f8f07fa6e9870dfbcea149520e669cc383a91e6b061f76d9f26972f6e7"
+  },
+  "source_package_manifest_sha256": "190e4b6a34859ea3dbfabd04d5a0224177e681c9cf3aed0a5e684d68e4a8506b",
+  "code_identity_update": {
+    "selector_original_sha256": "8aae7ad86fa494ca450af9ecb6a8c26963ee1e5494f0f1efe9d341209e3d2e17",
+    "selector_supplied_sha256": "922cb93fa1265a8cc50987812d3c062345b99aa2b676536173a68f21eef22d1e",
+    "reason": "Comments and docstrings edited; executable operations checked unchanged."
+  },
+  "files": {
+    ".gitattributes": "7f5ed42b5465e5a9fb62ad8d39289b5943d8af5aea797116bae51c483fafc62c",
+    "LICENSE": "9c427c309c62e7722b0b39a8149d083969ccc33869f1d8f43c1b4ad2434d4f2f",
+    "README.md": "1ee75a29cdd8e91a28ee226d14d1552cbacff3ffda0c0f6435b86570fe502f5d",
+    "REPRODUCTION_GUIDE.txt": "a0897e05087dabe57b19b231f3466a4c036a344e7c565f055c6d4f2f10229b90",
+    "analysis/CANDIDATE_MAPPING.json": "4145b7e4b097f7ee6c5c873a5f6103cf7ac371e4bd0ae7b536df58ec9844c730",
+    "analysis/DEVELOPMENT_EXAMPLES.json": "25bc35064a1e3fb91e979c43f816fb41ed85457efff06114e0d0fe4a8621e958",
+    "analysis/RETROSPECTIVE_SENSITIVITY.json": "23c99df316b37f0b6ff4f209347535230d934b6ba15bf5c85d240a6cec2fa6a3",
+    "catalogue_r3/CANDIDATE_MAPPING_R3.json": "ac1042ce4053151c1f7d2faf8eeab087133eb527298707c0db57d6d0fd304c69",
+    "catalogue_r3/DECISIONS_R3.json": "6d751137b53012744a6da6acef0c21249aff1ffa6538d4e81e163c188dddf4be",
+    "catalogue_r3/FORCE_8N_RECORDS.json": "dee940179a0a61e2e2727562c04ec4e861955b967813a2e97739a94a1ffa404d",
+    "catalogue_r3/PUBLIC_OMISSIONS.json": "7366d949d76839a5e64ef9b8615e68faa2ef1b6363c9997a923fe0ed9c430b6e",
+    "catalogue_r3/data/A_8N_reduced.npz": "7e0607873819f28d70766c05a2252ae47228b217acf7bb8608deeec12d1c91ff",
+    "catalogue_r3/data/B_8N_reduced.npz": "5efe40482c7de0a0a44170cb447a6ffea447fc66c623559c64a82295f145c95b",
+    "catalogue_r3/data/C_8N_reduced.npz": "44531f4d6dde4374ebbb47c359fd4dd283d1f78e7eb78f0b019fed99be063c24",
+    "catalogue_r3/data/DATA_PROVENANCE_8N.json": "6b5d75dfdb83e10f38b1e09518dc54e7c1aabcadfa0b4b816bbccdc626509a80",
+    "catalogue_r3/data/D_8N_reduced.npz": "b532f0556bfeb02b793137698f607a2e08cb3bcf9cf4066d6a9e9ac01711fca9",
+    "catalogue_r3/example_evidence_growth.py": "12e47ec34db290e77f08932e7614580443747cd857ded38d1427f4ab28754303",
+    "catalogue_r3/reproduce_8N_metrics.py": "a9d83194858ed4c8b94a69d7764ac62821d8b55d522c91be94c8913ac25c9c31",
+    "catalogue_r3/source/CONTROL_REPRODUCTION.json": "6214e590cdbe711836659d07a2f0565d3ebfb70f4280e24417354d5111bae46b",
+    "catalogue_r3/source/RESULTS_TABLE.md": "461739255a8d55f769ba4554402c63b9d5373275ba3f38169e76fa86b45cbfb8",
+    "catalogue_r3/source/point_right_dt5_force_a_08n_CHECKS.json": "ceac0237dd7195ce46e7d188ab79eada413a7f1537ff7034be4f69e13e807550",
+    "catalogue_r3/source/point_right_dt5_force_b_08n_CHECKS.json": "a18541d6f71621ddf5740383a3ea043d11387a2534beac6784694d5cc557cccc",
+    "catalogue_r3/source/point_right_dt5_force_c_08n_CHECKS.json": "2c889d823ea943d4761d21ebcd6b0955fdbcd24831c9a71abee5b8ab10b2f047",
+    "catalogue_r3/source/point_right_dt5_force_d_08n_CHECKS.json": "aa62e8984109a07e3aa3a4c3d7e3d13e96bc550bb11db561d3dd73cba042ce47",
+    "catalogue_r3/test_catalogue_r3.py": "a6f9d58f53635203d44fea192983c03c2b3aa884a882bbba117dbba95432ca64",
+    "catalogue_r4/CANDIDATE_MAPPING_R4.json": "c7bc810f12e4f48b308f9ca564c36447b2b02054f6c737827c0f558d120df305",
+    "catalogue_r4/DECISIONS_R4.json": "924ffd4d56189208379dd8f74ae3c2e3e4cedc8f044315989c74c755f0344a6e",
+    "catalogue_r4/test_catalogue_r4.py": "4147b4ed7c7f7c8411b1cbd99c3a3236cd131532037e020bda13e3f6fa770871",
+    "data/A_reduced.npz": "d6ec9f5a503c9f6e8fbea3fc402c9cce22b507b15b85d3dd9a5161c04a799a0c",
+    "data/B_reduced.npz": "6737568384dad71c94107309753d5763845ba72995fc610881465f3dda96c336",
+    "data/C_reduced.npz": "f2716f7a5bf82466fe9fbcfb186041c78a4b39bb3c24f09a13d9031ef161bf2e",
+    "data/DATA_PROVENANCE.json": "943b38d7c71c112eb0af19a7696900ff106387a30ab64c76ba7158bef0d9e949",
+    "data/D_reduced.npz": "940f91aaf20f64a04cfad07e83fa41000c20980fcfd163c938d927a56ce37f51",
+    "docs/FIGURE_SOURCES_SUBMITTED.json": "1179b870634ff70ba8e63f7ea936d4f39a26399867f2026831d60273b9c98b58",
+    "docs/HISTORICAL_VALIDATION.json": "11a36fec06c702050156f6e7c8bfe98ea9e160cd7267ed94e426df17e595a2e9",
+    "docs/IDENTITY_MAP.json": "9ea5ca06f22ccff167fab86add6ad8f6a967a4054bed8267a43b7ab83b301e93",
+    "docs/UR5_RECORD_UPDATES.md": "9c9be888f60fcc8b6189d5317067e41cc0dc931a3885a57ce826551219b7e66f",
+    "figures/FIGURE_SOURCES.json": "9b863ffb4a1dfc3e9f1076d861a0d29fa9d797fdfa3cd9d7737507725237a272",
+    "figures/figure1_framework_overview.png": "b99179bc31b52f445883a13bc3980925e3379e9b935791b9b4986819521ea790",
+    "figures/figure1_framework_overview.pptx": "f61508894ecc7dcf04898f2b005338411cabbe67446e5b8d0525227d23e8822c",
+    "figures/figure1_framework_overview.svg": "3503c77e42c76880fe5a552309095371148363fe15d556db4a1ecee38d8b4a40",
+    "figures/figure2_decision_for_one_subtask.png": "74fd7d6af8116547cb08ad7962e16717fb1264a5d396c39c4595ae5ae471d7b2",
+    "figures/figure2_decision_for_one_subtask.pptx": "b793681c4c6a2a93df4ccbc6e87709fa5906a003e9f8d4b2054d3df82edea0c0",
+    "figures/figure2_decision_for_one_subtask.svg": "66ed184507396e214a9537a06a3769254256b662b912b5a28ff1a59223ca026d",
+    "figures/figure3_ur3_case.png": "df03c30c4a0c94f1778203d641257ab30daa5725e0ad4597c64a8157418d5804",
+    "figures/figure4_ur5_case.png": "b855cdf0f9ea7ee7446ac7c250fbea182093b2d542045918c1808745025938a4",
+    "figures/figure5_g1_case.png": "917f2f89bb64f318cc9b3509bf21aa9ceb996b820b0ef2cc713fe49adc4c01c2",
+    "figures/figure6_job_plans.png": "043aa2bcf61a397cbc06c89a289bbb9c2278d528b17be9e7bfdfb1854f55ff2a",
+    "historical/UR5_OPERATION_CONFIRMATION_20260929.json": "9ced2b592dcf583bc967c46800120d6b7b52f2b8844799d4936a6a2db9812e2b",
+    "historical/decision_prototype.py": "85a890d2faefc2addc046f94b75c0f67440ffb84d24ff4416344cb7d48d22eef",
+    "job_example/CONTRACT.md": "2f3713824538e5b8a677ab53db3db10b69e91130ab8f88639f30aa3ea0ea1f99",
+    "job_example/author_declarations.py": "196ecce4b6cbeefe5e980486cf2a6c118d9f105a97b8fb25689365e06bacb143",
+    "job_example/job_plan.py": "de498e9b1a18765a25a5754b67cfdcbbb29e91b72386e23153b33d99e0d17bca",
+    "job_example/negative_controls.py": "1f5bbfa3f687bc6a6bc06bbef454f0638bd810aa5ce8841ab5bc287cf55a02f9",
+    "job_example/run_example.py": "f09d9211dd0615ae4120626dc9a90f1ba67f96fcc951bf2ab3e889f603853ca7",
+    "job_example/scenarios/customer_building.json": "7dc7de4967a9ca3ac990de2d4da870c1806f3a194ac601e9bcd6cfbf28c2677c",
+    "job_example/scenarios/tested_contexts.json": "d88d1ccf8f74c8e74e64b76315c39b5ab8576331f89ac539d75b6a9776237e8a",
+    "job_example/test_job_plan.py": "4df50ad307ed3a0aa3a7f3448905ed6525fc0b8c07140f19ac9ddbf4efe75760",
+    "lifecycle_example/LIFECYCLE_B.json": "49f9805dde562a62031312905e71dd04561da7e1e5164e464a556d54e0db003b",
+    "lifecycle_example/lifecycle_b.py": "c685b2b48facbbda9d5b930a88f8cd6a805bf21ccd5e46d0032a09e499d136ad",
+    "lifecycle_example/test_lifecycle_b.py": "711972ae28e0601a8e0bf6fbe1114a4d5cfba072454dc75969ffb5f6bbbf2344",
+    "records/CASE_CAPABILITY_RECORDS.json": "50bf05f5a3e1f2fd146002598de43d04683b2c6803d5a9d8f8b73cbca1ad6d5b",
+    "records/DECISION_TRACE.json": "0b53c93c29add6d97fa267e5cdd9f1097cdf01a56e45797109256924911528c5",
+    "records/README.md": "9393fb9f4bcf837882f71fc3467b44896027c3570337c7bb134963eb9779666b",
+    "records/SPATIAL_RESULTS_SUMMARY.json": "5ee5f34801ce1f27eb1506db48057f930f8fa00e608ad7a7cf78d30acb6b95aa",
+    "records/TABLE2.md": "2ecfb158d2af583a3afcf75bd66b48cf348f9164a5e9155ed8bba38e41903dfd",
+    "records/TABLE2_OLD_REFUSAL_CONTROL.md": "5e9a234b09c3c851fe8d6d1bf615212457f5ad64fdd0a6aa2952cbee3e4e1c8b",
+    "records/UR5_OPERATION_CLARIFICATION.json": "df2764cc0b4a39bf3de417feafe4ce3a9d486beebd6b07e5bf528d07780fe3a2",
+    "records/UR5_OPERATION_CONFIRMATION_R37.json": "62c74d4727dc801d7a217a6da84b8405dc2e737dcb5eb20bc98265fdd93c2f3d",
+    "repro/fuzz_invariants.py": "59d4301e5ddfec7b20d93cf3b04b4e047bee819425432f75c564528a9fd509ab",
+    "reproduce_all.py": "d0d3e83453df0bffb9d3bfcd0601855331434ee3332d59090200ee8dd2868374",
+    "scripts/check_table2.py": "2bd4c285182dbbba0f56fc65acaf3bb1942d461e68422a29678d12090666fb1f",
+    "scripts/recorded_metric_example.py": "44f9f5de8485d1ad9224be444d7f8cba7dd25d9eca71152b051322f2af5f6b1a",
+    "scripts/reproduce.py": "f4b4c0f2a95d29a1b15cf6593410ae090190f2e61fa21dc5af1d685c1010cf79",
+    "scripts/reproduce_metrics.py": "4b53c1bb1f22e9aef86d3464b93a13f335977bca0d65eadd267af0c73d92edbf",
+    "scripts/retrospective_sensitivity.py": "f1a2b1c5dce49e372622670751465ed258adb2c286f6b66eb24796030b1b82c1",
+    "scripts/ur5_detection_request_example.py": "fdf434b3cf3a2c9f5eac4e0bc9129012fe72f250c9da0765bb4fb695cd657ed2",
+    "selector/build_examples.py": "200718e3824a17e7698c39b0dd4c0128a014dec73ec19c3da394fd6e190ddd28",
+    "selector/selector.py": "922cb93fa1265a8cc50987812d3c062345b99aa2b676536173a68f21eef22d1e",
+    "selector/test_selector.py": "a3409efb94c1495adf996167fa30936e4f63fca4cb567b97e0ac66cc373f220a",
+    "selector/validate_and_attack_original.py": "653a3a524fff8b15672321a77dffef55b09df3194d0be6261c4a1ea8d6df4f4a"
+  },
+  "license": "MIT",
+  "optional_commands": [
+    [
+      "repro/fuzz_invariants.py",
+      "verification/FUZZ_INVARIANTS.json"
+    ],
+    [
+      "selector/validate_and_attack_original.py"
+    ],
+    [
+      "scripts/retrospective_sensitivity.py"
+    ]
+  ],
+  "corrects_public_commit": "e81fd955b62d327f0c387b46be56bf61df6b90fd",
+  "revision_history": [
+    {
+      "date": "2026-11-14",
+      "source_release": "corrected_release_20261106",
+      "source_manifest_sha256": "df33bf7b4727d072217ddb03ee58347b3d9c99090f2f3b66821fdfca3fc4c893",
+      "changes": "Documentation changes only: clearer wording, corrected scope of the historical hash map, and a README correction to the historical UR5 force-measurement wording. Scientific records, Python code and expected outputs are unchanged.",
+      "changed_files": [
+        "README.md",
+        "docs/CORRECTED_RELEASE.md",
+        "docs/IDENTITY_MAP.json",
+        "job_example/CONTRACT.md"
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "source_release": "research_wording_release_20261114",
+      "source_manifest_sha256": "29eaddeb3f0afcadcd3a9f84f87fdd1e107b88532e0f32c7c62d01ffe7a6f7c1",
+      "changes": "Two historical documentation labels reworded; counts, historical hash values, code, research records and expected outputs unchanged."
+    },
+    {
+      "date": "2026-11-27",
+      "release": "research_revision_20261127",
+      "manifest_sha256": "b6c7508274fef11e847cf9ed07ca2d5be867ff29c272fe7b32c561fb5c466fed",
+      "changes": "Adds the revised manuscript figures, reproduction guide and two checked examples. Corrects the UR5 narrative summary while preserving earlier source records. Numerical data, frozen catalogue inputs and decision code are unchanged."
+    },
+    {
+      "date": "2026-11-28",
+      "release": "research_release_20261128",
+      "previous_release_manifest_sha256": "b6c7508274fef11e847cf9ed07ca2d5be867ff29c272fe7b32c561fb5c466fed",
+      "previous_public_manifest_sha256": "9ef5314ee353d1e0e21132ed812784727f959e48dd16dffdbe00f7f3347bd77c",
+      "changes": [
+        "README.md: public app-source repository link added; the UR5 figure shown; the correction-history paragraph removed from the introduction (the details were retained in docs/CORRECTED_RELEASE.md in that version); wording revised.",
+        "REPRODUCTION_GUIDE.txt: public app-source repository link added; wording revised; a note on checking the upload removed.",
+        "records/README.md added: it lists the frozen UR5 entries that keep earlier wording and points to docs/UR5_RECORD_UPDATES.md.",
+        "records/UR5_OPERATION_CONFIRMATION_R37.json: the source of the answers is named as our co-author who developed the UR5 programs; the points are unchanged.",
+        "figures/FIGURE_SOURCES.json: panel-source pointers added for Figures 3 and 5; source labels simplified.",
+        "docs/CORRECTED_RELEASE.md: a sentence on checking the upload removed.",
+        "The separate revision notes in this manifest are combined into this list."
+      ],
+      "scope": "Documentation only. Code, tests, numerical arrays, catalogues, frozen records and expected outputs are unchanged.",
+      "intermediate_sources": [
+        {
+          "date": "2026-11-28",
+          "source_release": "research_revision_20261128",
+          "manifest_sha256": "144518031188da1187ed7d66bf5a665fb90c7c9970ddf8714a519a15b4055f3a",
+          "changes": "Add the verified public app-source link and distinguish frozen capability inputs from the corrected operating summary. No program, numerical data or recorded decision changed."
+        },
+        {
+          "date": "2026-11-28",
+          "manifest_sha256": "9cdb21d30f4deb5cc8db8bc725fc452ca2caecee213aeae51fb13a03dae5aa3d",
+          "changes": "Display the existing UR5 figure in the README. No image, program, data or recorded decision changed."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "source_manifest_sha256": "2d2d7178432fe3d848eb84c4d1c308a832b4712e00a1678018f2e4ae931aebf9",
+      "omitted_document": "docs/CORRECTED_RELEASE.md",
+      "omitted_document_sha256": "0ae6b67eb386cb49957f0c5e716416944853a057d594f0d60ad00feed4184c3b",
+      "changes": "The historical repair note is omitted from this distribution and its README entry is removed. Earlier history entries describe the files present in those earlier versions.",
+      "scope": "Packaging and documentation only. Programs, tests, measured data, capability records and expected generated outputs are unchanged."
+    }
+  ]
+}

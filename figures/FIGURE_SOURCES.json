@@ -1,0 +1,72 @@
+{
+  "figure1_framework_overview.png": {
+    "figure": 1,
+    "file": "figure1_framework_overview.png",
+    "sha256": "b99179bc31b52f445883a13bc3980925e3379e9b935791b9b4986819521ea790",
+    "source": "Revised manuscript, 26 November 2026",
+    "manuscript_sha256": "f7ac5950b7b143ffbeed20ef37c00f4d31f804430b9838e5d2f7e48a663c9ba3",
+    "embedded_member": "word/media/image1.png",
+    "scope": "Exact embedded image bytes; no new image or scientific result was generated.",
+    "rights": "Authors' figure; repository licence applies to the authors' original work.",
+    "editable_assets": {
+      "figure1_framework_overview.svg": "3503c77e42c76880fe5a552309095371148363fe15d556db4a1ecee38d8b4a40",
+      "figure1_framework_overview.pptx": "f61508894ecc7dcf04898f2b005338411cabbe67446e5b8d0525227d23e8822c"
+    }
+  },
+  "figure2_decision_for_one_subtask.png": {
+    "figure": 2,
+    "file": "figure2_decision_for_one_subtask.png",
+    "sha256": "74fd7d6af8116547cb08ad7962e16717fb1264a5d396c39c4595ae5ae471d7b2",
+    "source": "Revised manuscript, 26 November 2026",
+    "manuscript_sha256": "f7ac5950b7b143ffbeed20ef37c00f4d31f804430b9838e5d2f7e48a663c9ba3",
+    "embedded_member": "word/media/image2.png",
+    "scope": "Exact embedded image bytes; no new image or scientific result was generated.",
+    "rights": "Authors' figure; repository licence applies to the authors' original work.",
+    "editable_assets": {
+      "figure2_decision_for_one_subtask.svg": "66ed184507396e214a9537a06a3769254256b662b912b5a28ff1a59223ca026d",
+      "figure2_decision_for_one_subtask.pptx": "b793681c4c6a2a93df4ccbc6e87709fa5906a003e9f8d4b2054d3df82edea0c0"
+    }
+  },
+  "figure3_ur3_case.png": {
+    "figure": 3,
+    "file": "figure3_ur3_case.png",
+    "sha256": "df03c30c4a0c94f1778203d641257ab30daa5725e0ad4597c64a8157418d5804",
+    "source": "Revised manuscript, 26 November 2026",
+    "manuscript_sha256": "f7ac5950b7b143ffbeed20ef37c00f4d31f804430b9838e5d2f7e48a663c9ba3",
+    "embedded_member": "word/media/image3.png",
+    "scope": "Exact embedded image bytes; no new image or scientific result was generated.",
+    "rights": "Reproduced from Goonetilleke and Khalid (2026), Frontiers in Robotics and AI 13:1897261, CC BY. Credit remains in the manuscript caption.",
+    "panel_sources": "docs/FIGURE_SOURCES_SUBMITTED.json, entry figure2_ur3_case.png: the same image bytes (SHA-256 df03c30c4a0c94f1778203d641257ab30daa5725e0ad4597c64a8157418d5804), with the article pages and panels it was composed from."
+  },
+  "figure4_ur5_case.png": {
+    "figure": 4,
+    "file": "figure4_ur5_case.png",
+    "sha256": "b855cdf0f9ea7ee7446ac7c250fbea182093b2d542045918c1808745025938a4",
+    "source": "Revised manuscript, 26 November 2026",
+    "manuscript_sha256": "f7ac5950b7b143ffbeed20ef37c00f4d31f804430b9838e5d2f7e48a663c9ba3",
+    "embedded_member": "word/media/image4.png",
+    "scope": "Exact embedded image bytes; no new image or scientific result was generated.",
+    "rights": "Authors' figure; repository licence applies to the authors' original work."
+  },
+  "figure5_g1_case.png": {
+    "figure": 5,
+    "file": "figure5_g1_case.png",
+    "sha256": "917f2f89bb64f318cc9b3509bf21aa9ceb996b820b0ef2cc713fe49adc4c01c2",
+    "source": "Revised manuscript, 26 November 2026",
+    "manuscript_sha256": "f7ac5950b7b143ffbeed20ef37c00f4d31f804430b9838e5d2f7e48a663c9ba3",
+    "embedded_member": "word/media/image5.png",
+    "scope": "Exact embedded image bytes; no new image or scientific result was generated.",
+    "rights": "Authors' simulation renders and plot. The G1 robot and scripted LinkerHand model retain their own asset licences; no robot model files are distributed here.",
+    "panel_sources": "docs/FIGURE_SOURCES_SUBMITTED.json, entry figure4_g1_case.png. This image differs from that composition only inside the panel (c) note (pixel box x 1738-1796, y 905-938), where the table reference now reads Table 10 instead of the submitted Table 5."
+  },
+  "figure6_job_plans.png": {
+    "figure": 6,
+    "file": "figure6_job_plans.png",
+    "sha256": "043aa2bcf61a397cbc06c89a289bbb9c2278d528b17be9e7bfdfb1854f55ff2a",
+    "source": "Revised manuscript, 26 November 2026",
+    "manuscript_sha256": "f7ac5950b7b143ffbeed20ef37c00f4d31f804430b9838e5d2f7e48a663c9ba3",
+    "embedded_member": "word/media/image6.png",
+    "scope": "Exact embedded image bytes; no new image or scientific result was generated.",
+    "rights": "Authors' figure; repository licence applies to the authors' original work."
+  }
+}
